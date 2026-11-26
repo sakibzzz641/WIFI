@@ -1,0 +1,8 @@
+# Python Requirements for Sakib-WiFi-Jammer
+# This script uses only Python Standard Libraries (os, sys, time, json, subprocess).
+# Therefore, no additional 'pip' packages are required.
+
+# SYSTEM REQUIREMENTS (Not installable via pip):
+# You must have the following tools installed on your Kali Linux:
+# sudo apt update
+# sudo apt install aircrack-ng
