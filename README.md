@@ -64,44 +64,43 @@ sudo python3 wifi.py
 
 ## 🕹️ How to Use the Menu
 ### [1] Setup Monitor Mode
-Enter your interface name (e.g., wlan0 or wlan1).
+- Enter your interface name (e.g., wlan0 or wlan1).
 
-The script kills interfering processes and starts monitor mode.
+- The script kills interfering processes and starts monitor mode.
 
-Enter the new monitor interface name (e.g., wlan0mon or wlan1mon).
+- Enter the new monitor interface name (e.g., wlan0mon or wlan1mon).
 
 ### [2] Scan Networks
-Enter the monitor interface name.
+- Enter the monitor interface name.
 
-The screen will display nearby Wi-Fi networks (BSSID), Channels (CH), and connected clients (STATION MAC).
+- The screen will display nearby Wi-Fi networks (BSSID), Channels (CH), and connected clients (STATION MAC).
 
-Press Ctrl + C to stop scanning once you note your target BSSID and Station MAC.
+- Press Ctrl + C to stop scanning once you note your target BSSID and Station MAC.
 
 ### [3] Deauth Attack + Auto Handshake Capture
-Enter the Target BSSID and Channel.
+- Enter the Target BSSID and Channel.
+- Choose to attack a [1] Specific Device or [2] Entire Network.
 
-Choose to attack a [1] Specific Device or [2] Entire Network.
+- Enter the number of packets (e.g., 100) or 0 for an infinite loop.
 
-Enter the number of packets (e.g., 100) or 0 for an infinite loop.
-
-Magic: The script will automatically open a second terminal to run airodump-ng and capture the WPA Handshake (saved as .cap file) while the attack is running.
+- Magic: The script will automatically open a second terminal to run airodump-ng and capture the WPA Handshake (saved as .cap file) while the attack is running.
 
 ### [4] Crack Password (Bruteforce)
-Enter the name of the .cap file (e.g., capture-01.cap).
+- Enter the name of the .cap file (e.g., capture-01.cap).
 
-Select a wordlist:
+- Select a wordlist:
 
-[1] Default: Uses Kali's default rockyou.txt.
+-- [1] Default: Uses Kali's default rockyou.txt.
 
-[2] Custom: Enter your own wordlist path. The script saves this path for next time!
+-- [2] Custom: Enter your own wordlist path. The script saves this path for next time!
 
-[3] Saved: Use the wordlist you previously saved.
+-- [3] Saved: Use the wordlist you previously saved.
 
-Sit back and let aircrack-ng find the password.
+- Sit back and let aircrack-ng find the password.
 
 ### [5] Cleanup & Restore Internet
-Enter your monitor interface name.
+- Enter your monitor interface name.
 
-The script stops monitor mode and restarts NetworkManager so you can browse the internet normally again.
+- The script stops monitor mode and restarts NetworkManager so you can browse the internet normally again.
 
 
