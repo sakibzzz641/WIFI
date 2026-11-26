@@ -86,21 +86,20 @@ sudo python3 wifi.py
 - Magic: The script will automatically open a second terminal to run airodump-ng and capture the WPA Handshake (saved as .cap file) while the attack is running.
 
 ### [4] Crack Password (Bruteforce)
-- Enter the name of the .cap file (e.g., capture-01.cap).
 
+- Enter the name of the `.cap` file (e.g., `capture-01.cap`)
 - Select a wordlist:
-
--- [1] Default: Uses Kali's default rockyou.txt.
-
--- [2] Custom: Enter your own wordlist path. The script saves this path for next time!
-
--- [3] Saved: Use the wordlist you previously saved.
-
-- Sit back and let aircrack-ng find the password.
+  - **[1] Default:** Uses Kali's default `rockyou.txt`
+  - **[2] Custom:** Enter your own wordlist path. The script saves this path for next time!
+  - **[3] Saved:** Use the wordlist you previously saved
+- Sit back and let `aircrack-ng` find the password
 
 ### [5] Cleanup & Restore Internet
 - Enter your monitor interface name.
 
 - The script stops monitor mode and restarts NetworkManager so you can browse the internet normally again.
 
+---
 
+## 📜 License
+This project is licensed under the MIT License.
