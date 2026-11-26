@@ -34,8 +34,10 @@ Before running this script, ensure you have the following:
 *To install `aircrack-ng` if you don't have it:*
 ```bash
 sudo apt update
+```
+```bash
 sudo apt install aircrack-ng
-
+```
 
 ## 🚀 Installation & Usage
 
@@ -43,6 +45,8 @@ sudo apt install aircrack-ng
 
 ```bash
 git clone https://github.com/YourGitHubUsername/WIFI.git
+```
+```bash
 cd WIFI
 ```
 
