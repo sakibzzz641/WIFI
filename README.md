@@ -53,13 +53,13 @@ cd WIFI
 ### 2. Make the script executable
 
 ```bash
-chmod +x sakib_r.py
+chmod +x wifi.py
 ```
 
 ### 3. Run the script with root privileges
 
 ```bash
-sudo python3 sakib_r.py
+sudo python3 wifi.py
 ```
 
 
